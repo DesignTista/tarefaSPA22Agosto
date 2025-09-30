@@ -1,0 +1,19 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body{
+  background-color: rgb(117, 142, 169);
+  color: rgb(246, 255, 255);
+  align-items: center;
+  display: flex;
+}
+ul{
+  list-style: none;
+}
+
+
+
